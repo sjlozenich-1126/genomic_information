@@ -1,0 +1,18 @@
+PLINK v1.9.0-b.7.11 64-bit (19 Aug 2025)
+Options in effect:
+  --extract c:\Users\shane\genomic data\my_modern_dna.bim
+  --geno v66.p1_1240K.aadr.patch.PUB.geno
+  --ind v66.p1_1240K.aadr.patch.PUB.ind
+  --make-bed
+  --memory 3500
+  --out ancient_matched_variants
+  --snp v66.p1_1240K.aadr.patch.PUB.snp
+
+Hostname: SJLHOOQ
+Working directory: c:\Users\shane\genomic data
+Start time: Fri Jun 12 11:55:58 2026
+
+Error: Invalid --geno parameter 'v66.p1_1240K.aadr.patch.PUB.geno'.
+For more information, try "plink --help <flag name>" or "plink --help | more".
+
+End time: Fri Jun 12 11:55:58 2026

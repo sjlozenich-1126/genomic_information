@@ -1,0 +1,7 @@
+genotypename: v66.p1_1240K.aadr.patch.PUB.geno
+snpname: v66.p1_1240K.aadr.patch.PUB.snp
+indivname: v66.p1_1240K.aadr.patch.PUB.ind
+outputformat: PED
+pedigreeoutname: ancient_matched_variants.ped
+mapoutname: ancient_matched_variants.map
+familydiscards: No

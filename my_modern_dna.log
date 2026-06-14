@@ -1,0 +1,31 @@
+PLINK v1.9.0-b.7.11 64-bit (19 Aug 2025)
+Options in effect:
+  --23file c:\Users\shane\genomic data\my_heritage_cleaned_23andme.txt ThePrussianApplicate
+  --make-bed
+  --out my_modern_dna
+
+Hostname: SJLHOOQ
+Working directory: c:\Users\shane\genomic data
+Start time: Fri Jun 12 11:51:43 2026
+
+Random number seed: 1781290303
+7834 MB RAM detected; reserving 3917 MB for main workspace.
+--23file: my_modern_dna-temporary.bed + my_modern_dna-temporary.bim +
+my_modern_dna-temporary.fam written.
+778 variants with indel calls present.  '--snps-only no-DI' or
+--list-23-indels may be useful here.
+Inferred sex: male.
+609346 variants loaded from .bim file.
+1 person (1 male, 0 females) loaded from .fam.
+Using 1 thread (no multithreaded calculations invoked).
+Before main variant filters, 1 founder and 0 nonfounders present.
+Calculating allele frequencies... done.
+Warning: 125 het. haploid genotypes present (see my_modern_dna.hh ); many
+commands treat these as missing.
+Total genotyping rate is exactly 1.
+609346 variants and 1 person pass filters and QC.
+Note: No phenotypes present.
+--make-bed to my_modern_dna.bed + my_modern_dna.bim + my_modern_dna.fam ...
+done.
+
+End time: Fri Jun 12 11:51:45 2026
