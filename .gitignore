@@ -1,0 +1,27 @@
+# Large genomic data and generated outputs
+Genomic_Data_Vault/
+NG-25051_*
+trimmed_output/
+Archaeogenetic_Outputs/
+System_Logs/
+plink_win64_20250819/
+
+# Common large binary / analysis artifacts
+*.fastq
+*.fastq.gz
+*.fasta
+*.vcf
+*.bed
+*.bim
+*.fam
+*.map
+*.geno
+*.snp
+*.pdf
+*.zip
+*.xlsx
+*.png
+*.gz
+
+# Local diagnostics
+gcm-diagnose.log
